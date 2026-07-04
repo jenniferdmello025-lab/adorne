@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adorné Shop</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="shop-page">
+
+    <nav class="navbar">
+        <div class="logo">Adorné</div>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="shop.html">Shop</a></li>
+            <li><a href="cart.html">Cart</a></li>
+            <li><a href="index.html#brands">For Brands</a></li>
+            <li><a href="index.html#about">About</a></li>
+        </ul>
+    </nav>
+
+    <section class="shop-page-hero">
+        <p class="mini-heading">Shop Adorné</p>
+        <h1>Light. Dark. Everything in between.</h1>
+        <p>Browse necklaces, bracelets, earrings and accessories across both collections.</p>
+    </section>
+
+    <section class="products-section shop-products-page" id="products">
+    <div class="section-heading">
+        <p class="mini-heading">All pieces</p>
+        <h2>The Shop</h2>
+
+        <div class="filter-group">
+            <p class="filter-label">Collection</p>
+            <div class="filter-buttons collection-filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="light">Light</button>
+                <button class="filter-btn" data-filter="dark">Dark</button>
+            </div>
+        </div>
+
+        <div class="filter-group">
+            <p class="filter-label">Category</p>
+            <div class="filter-buttons category-filters">
+                <button class="category-btn active" data-type="all">All Types</button>
+                <button class="category-btn" data-type="necklace">Necklaces</button>
+                <button class="category-btn" data-type="bracelet">Bracelets</button>
+                <button class="category-btn" data-type="earrings">Earrings</button>
+                <button class="category-btn" data-type="other">Other Accessories</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="products-grid">
+
+        <div class="product-card" data-category="light" data-type="necklace">
+            <div class="product-image"></div>
+            <h3>Monsoon Necklace</h3>
+            <p>Light Collection • Necklace</p>
+            <span class="price">₹799</span>
+            <button class="cart-btn" data-name="Monsoon Necklace" data-price="799">Add to Cart</button>
+        </div>
+
+        <div class="product-card" data-category="light" data-type="necklace">
+            <div class="product-image"></div>
+            <h3>Solstice Necklace</h3>
+            <p>Light Collection • Necklace</p>
+            <span class="price">₹849</span>
+            <button class="cart-btn" data-name="Solstice Necklace" data-price="849">Add to Cart</button>
+        </div>
+
+        <div class="product-card" data-category="light" data-type="bracelet">
+            <div class="product-image"></div>
+            <h3>Riviera Bracelet</h3>
+            <p>Light Collection • Bracelet</p>
+            <span class="price">₹599</span>
+            <button class="cart-btn" data-name="Riviera Bracelet" data-price="599">Add to Cart</button>
+        </div>
+
+        <div class="product-card" data-category="light" data-type="earrings">
+            <div class="product-image"></div>
+            <h3>Dawn Earrings</h3>
+            <p>Light Collection • Earrings</p>
+            <span class="price">₹699</span>
+            <button class="cart-btn" data-name="Dawn Earrings" data-price="699">Add to Cart</button>
+        </div>
+
+        <div class="product-card" data-category="dark" data-type="necklace">
+            <div class="product-image"></div>
+            <h3>Midnight Necklace</h3>
+            <p>Dark Collection • Necklace</p>
+            <span class="price">₹899</span>
+            <button class="cart-btn" data-name="Midnight Necklace" data-price="899">Add to Cart</button>
+        </div>
+
+        <div class="product-card" data-category="dark" data-type="bracelet">
+            <div class="product-image"></div>
+            <h3>Noir Bracelet</h3>
+            <p>Dark Collection • Bracelet</p>
+            <span class="price">₹649</span>
+            <button class="cart-btn" data-name="Noir Bracelet" data-price="649">Add to Cart</button>
+        </div>
+
+        <div class="product-card" data-category="dark" data-type="earrings">
+            <div class="product-image"></div>
+            <h3>Velvet Earrings</h3>
+            <p>Dark Collection • Earrings</p>
+            <span class="price">₹749</span>
+            <button class="cart-btn" data-name="Velvet Earrings" data-price="749">Add to Cart</button>
+        </div>
+
+        <div class="product-card" data-category="dark" data-type="other">
+            <div class="product-image"></div>
+            <h3>Obsidian Charm</h3>
+            <p>Dark Collection • Other Accessories</p>
+            <span class="price">₹799</span>
+            <button class="cart-btn" data-name="Obsidian Charm" data-price="799">Add to Cart</button>
+        </div>
+
+    </div>
+</section>
+
+    <script src="script.js"></script>
+</body>
+</html>
